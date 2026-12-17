@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T13:43:00.095535+00:00",
+  "generated_at": "2026-12-17T18:40:50.170184+00:00",
   "note": "Diagnostic based on exact catalog names; categories are approximate and may include items hidden in storefront. Missing does not mean unavailable on YouPin.",
   "total_checked": 51313,
-  "total_missing": 24203,
+  "total_missing": 24198,
   "categories": {
     "Adesivos": {
       "checked": 23854,
@@ -34,8 +34,8 @@
     },
     "Armas e skins": {
       "checked": 16918,
-      "missing": 5702,
-      "priced": 11216,
+      "missing": 5699,
+      "priced": 11219,
       "examples_missing": [
         "Souvenir AK-47 | AUTOEXEC (Factory New)",
         "Souvenir AK-47 | AUTOEXEC (Minimal Wear)",
@@ -84,8 +84,8 @@
     },
     "Facas": {
       "checked": 5220,
-      "missing": 489,
-      "priced": 4731,
+      "missing": 488,
+      "priced": 4732,
       "examples_missing": [
         "★ StatTrak™ Bayonet | Freehand (Well-Worn)",
         "★ StatTrak™ Bayonet | Freehand (Battle-Scarred)",
@@ -97,11 +97,11 @@
         "★ StatTrak™ Bayonet | Case Hardened (Factory New)",
         "★ StatTrak™ Bayonet | Case Hardened (Factory New)",
         "★ StatTrak™ Bayonet | Lore (Well-Worn)",
+        "★ StatTrak™ Bayonet | Autotronic (Well-Worn)",
         "★ Bayonet | Forest DDPAT (Factory New)",
         "★ StatTrak™ Bayonet | Forest DDPAT (Factory New)",
         "★ StatTrak™ Bayonet | Forest DDPAT (Well-Worn)",
-        "★ Bayonet | Forest DDPAT (Factory New)",
-        "★ StatTrak™ Bayonet | Forest DDPAT (Factory New)"
+        "★ Bayonet | Forest DDPAT (Factory New)"
       ]
     },
     "Grafites": {
@@ -158,8 +158,8 @@
     },
     "Outros": {
       "checked": 1761,
-      "missing": 854,
-      "priced": 907,
+      "missing": 853,
+      "priced": 908,
       "examples_missing": [
         "5 Year Veteran Coin",
         "Champion at DreamHack 2013",
