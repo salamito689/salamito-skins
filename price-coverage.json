@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T22:14:40.991826+00:00",
+  "generated_at": "2026-12-24T02:45:26.433384+00:00",
   "note": "Diagnostic based on exact catalog names; categories are approximate and may include items hidden in storefront. Missing does not mean unavailable on YouPin.",
   "total_checked": 51315,
-  "total_missing": 24176,
+  "total_missing": 24177,
   "categories": {
     "Adesivos": {
       "checked": 23855,
@@ -84,8 +84,8 @@
     },
     "Facas": {
       "checked": 5220,
-      "missing": 475,
-      "priced": 4745,
+      "missing": 476,
+      "priced": 4744,
       "examples_missing": [
         "★ StatTrak™ Bayonet | Freehand (Well-Worn)",
         "★ StatTrak™ Bayonet | Freehand (Battle-Scarred)",
