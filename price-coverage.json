@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T23:51:38.621713+00:00",
+  "generated_at": "2026-12-28T04:20:25.546875+00:00",
   "note": "Diagnostic based on exact catalog names; categories are approximate and may include items hidden in storefront. Missing does not mean unavailable on YouPin.",
   "total_checked": 51315,
-  "total_missing": 24145,
+  "total_missing": 24141,
   "categories": {
     "Adesivos": {
       "checked": 23855,
@@ -34,8 +34,8 @@
     },
     "Armas e skins": {
       "checked": 16918,
-      "missing": 5676,
-      "priced": 11242,
+      "missing": 5673,
+      "priced": 11245,
       "examples_missing": [
         "Souvenir AK-47 | AUTOEXEC (Factory New)",
         "Souvenir AK-47 | AUTOEXEC (Minimal Wear)",
@@ -84,8 +84,8 @@
     },
     "Facas": {
       "checked": 5220,
-      "missing": 463,
-      "priced": 4757,
+      "missing": 462,
+      "priced": 4758,
       "examples_missing": [
         "★ StatTrak™ Bayonet | Freehand (Well-Worn)",
         "★ StatTrak™ Bayonet | Freehand (Battle-Scarred)",
